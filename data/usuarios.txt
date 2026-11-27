@@ -1,0 +1,3 @@
+admin;admin;ADMIN
+borja;1234;USER
+david;1234;USER
